@@ -1,0 +1,14 @@
+C:\Users\Muhammed Ally\source\repos\SectionB_Question1\bin\Debug\net10.0\SectionB_Question1.exe
+C:\Users\Muhammed Ally\source\repos\SectionB_Question1\bin\Debug\net10.0\SectionB_Question1.deps.json
+C:\Users\Muhammed Ally\source\repos\SectionB_Question1\bin\Debug\net10.0\SectionB_Question1.runtimeconfig.json
+C:\Users\Muhammed Ally\source\repos\SectionB_Question1\bin\Debug\net10.0\SectionB_Question1.dll
+C:\Users\Muhammed Ally\source\repos\SectionB_Question1\bin\Debug\net10.0\SectionB_Question1.pdb
+C:\Users\Muhammed Ally\source\repos\SectionB_Question1\obj\Debug\net10.0\SectionB_Question1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Muhammed Ally\source\repos\SectionB_Question1\obj\Debug\net10.0\SectionB_Question1.AssemblyInfoInputs.cache
+C:\Users\Muhammed Ally\source\repos\SectionB_Question1\obj\Debug\net10.0\SectionB_Question1.AssemblyInfo.cs
+C:\Users\Muhammed Ally\source\repos\SectionB_Question1\obj\Debug\net10.0\SectionB_Question1.csproj.CoreCompileInputs.cache
+C:\Users\Muhammed Ally\source\repos\SectionB_Question1\obj\Debug\net10.0\SectionB_Question1.dll
+C:\Users\Muhammed Ally\source\repos\SectionB_Question1\obj\Debug\net10.0\refint\SectionB_Question1.dll
+C:\Users\Muhammed Ally\source\repos\SectionB_Question1\obj\Debug\net10.0\SectionB_Question1.pdb
+C:\Users\Muhammed Ally\source\repos\SectionB_Question1\obj\Debug\net10.0\SectionB_Question1.genruntimeconfig.cache
+C:\Users\Muhammed Ally\source\repos\SectionB_Question1\obj\Debug\net10.0\ref\SectionB_Question1.dll
